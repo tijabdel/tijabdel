@@ -34,6 +34,7 @@ I am continuously expanding my knowledge of cloud technologies and modern DevOps
 | Project | Description | Technologies |
 |---------|-------------|--------------|
 | [FolioCraft](https://github.com/tijabdel/FolioCraft) | Multi-VM infrastructure, automation and monitoring | Docker, Terraform, Ansible, Prometheus, Grafana |
+| [Enterprise Network Administration](https://github.com/tijabdel/Enterprise-Network-Administration) | Enterprise network design, security and high availability | Cisco Packet Tracer, VLANs, HSRP, EtherChannel, RADIUS, ACLs, SNMP |
 | [StudentHouse](https://github.com/tijabdel/StudentHouse) | Student housing platform and database integration | Python, Django, Bootstrap, Leaflet |
 | [WAFFIR](https://github.com/tijabdel/WAFFIR) | Student budget management and backend development | PHP, MySQL, SQL |
 
