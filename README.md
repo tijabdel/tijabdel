@@ -13,7 +13,7 @@ I am continuously expanding my knowledge of cloud technologies and modern DevOps
 ## Technical Skills
 
 ### Cloud & DevOps
-- AWS, Docker, Docker Compose
+- AWS, Docker
 - Terraform, Ansible, Vagrant
 - Git, GitHub, GitLab
 - Prometheus, Grafana, Nginx
