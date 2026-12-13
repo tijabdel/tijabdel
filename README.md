@@ -1,4 +1,4 @@
-# Hi, I'm Abdelbarie Tijani 👋
+# Hi, I'm Abdelbarie Tijani
 
 **Systems & Networks Engineering Student at ENSA Tangier | Cloud & DevOps Enthusiast**
 
