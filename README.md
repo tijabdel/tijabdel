@@ -25,7 +25,7 @@ I am continuously expanding my knowledge of cloud technologies and modern DevOps
 - GNS3, Cisco Packet Tracer, Wireshark
 
 ### Programming & Databases
-- Python, C, Bash, PHP, SQL
+- Python, C, Java, Bash, PHP, SQL
 - HTML, CSS
 - MySQL, PostgreSQL
 
